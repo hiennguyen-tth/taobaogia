@@ -1,0 +1,100 @@
+/* Tờ giấy A4. Dùng chung cho xem trước và khi in: bề ngang nội dung đều là 182mm. */
+.to{--sac:#1f3a93;width:210mm;min-height:297mm;padding:15mm 14mm;background:#fff;color:#16181f;font:400 10.5pt/1.33 Plex,system-ui,sans-serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.to[data-sac=do]{--sac:#a3261f}.to[data-sac=luc]{--sac:#1e6446}.to[data-sac=nau]{--sac:#74471c}.to[data-sac=tim]{--sac:#5b2a80}.to[data-sac=den]{--sac:#222}
+.to p{margin:0}
+.to h2,.to h3{margin:0}
+.to .t-td{font:700 20pt/1.2 Bitter,Georgia,serif;text-wrap:balance}
+.to .t-logo{display:block;max-width:46mm;max-height:20mm;object-fit:contain}
+.to .t-ten{font:700 12.5pt/1.3 Bitter,Georgia,serif}
+.to .t-so{color:#b01f24;font-weight:600}
+.to .t-dong{display:flex;gap:1.5mm;margin-bottom:.4mm}
+.to .t-dong>span:first-child{flex:none;color:#4a4f60}
+.to .t-dong>span:last-child{flex:1;min-width:0;white-space:pre-line}
+.to .t-trong{border-bottom:1px dotted #777;min-height:1.3em}
+.to .t-nd{margin:2mm 0}
+
+.to table{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:3mm}
+.to thead{display:table-header-group}
+.to tr{break-inside:avoid;page-break-inside:avoid}
+.to th,.to td{padding:1.05mm 1.8mm;vertical-align:top;text-align:left}
+.to th{font-weight:600;font-size:9.5pt;line-height:1.25;vertical-align:middle}
+.to .c-stt{width:10mm;white-space:nowrap;overflow-wrap:normal;padding-left:0;padding-right:0;text-align:center}
+.to .c-dvt{width:17mm;text-align:center}
+.to .c-sl{width:20mm;text-align:right}
+.to .c-gia{width:29mm;text-align:right}
+.to .c-tt{width:33mm;text-align:right}
+.to td.c-ten{white-space:pre-line}
+
+.to .t-cong{display:flex;gap:6mm;align-items:flex-start;margin-top:3mm;break-inside:avoid;page-break-inside:avoid}
+.to .t-kem{flex:1;min-width:0;padding-top:.6mm}
+.to .t-chu+.t-kem{margin-top:3mm}
+.to .t-tong{width:96mm;margin-left:auto;flex:none}
+.to .t-tong p{display:flex;justify-content:space-between;gap:4mm;padding:.6mm 1.8mm}
+.to .t-tong p span:last-child{text-align:right}
+.to .t-tong .lon{font-weight:600;font-size:12pt;line-height:1.3}
+.to .t-chu{margin-top:3mm;break-inside:avoid}
+.to .t-chu b{font-weight:600}
+.to .t-tien{margin-left:1.5mm;font:700 14pt/1.3 Bitter,Georgia,serif}
+.to .t-ghi{margin-top:3mm;orphans:3;widows:3}
+.to .t-ghi h3{font:600 10.5pt/1.4 Plex,system-ui,sans-serif;break-after:avoid;page-break-after:avoid}
+.to .t-ghi p{white-space:pre-line}
+.to .t-ky{margin-top:5mm;break-before:avoid;page-break-before:avoid;break-inside:avoid;page-break-inside:avoid}
+.to .t-ky .ngay{text-align:right;margin-bottom:2mm}
+.to .t-ky .hang{display:flex;gap:6mm;text-align:center;min-height:25mm}
+.to .t-ky .hang>div{flex:1;min-width:0}
+.to .t-ky .hang b{display:block;font-weight:600}
+.to .t-ky .hang small{font-size:9pt;color:#4a4f60}
+
+/* 1. Kẻ ô: tiêu đề giữa trang, bảng kẻ đủ bốn phía */
+.to[data-mau=ke-o] .t-dau{display:flex;gap:5mm;align-items:flex-start}
+.to[data-mau=ke-o] .t-ben{flex:1;min-width:0}
+.to[data-mau=ke-o] .t-ten{color:var(--sac)}
+.to[data-mau=ke-o] .t-giua{text-align:center;margin:5mm 0 4mm}
+.to[data-mau=ke-o] .t-td{color:var(--sac);text-transform:uppercase}
+.to[data-mau=ke-o] table,.to[data-mau=ke-o] th,.to[data-mau=ke-o] td{border:1px solid #565b6b}
+.to[data-mau=ke-o] th{text-align:center;color:var(--sac)}
+/* rộng bằng bốn cột số cuối bảng */
+.to[data-mau=ke-o] .t-tong{width:99mm}
+.to .t-cach{display:inline-block;width:6mm}
+.to[data-mau=ke-o] .t-tong .lon{border-top:1px solid #565b6b}
+
+/* 2. Dải màu: khối màu đầu trang, hai bên đặt cạnh nhau, dòng xen kẽ */
+.to[data-mau=dai-mau] .t-dai{display:flex;justify-content:space-between;align-items:center;gap:6mm;background:var(--sac);color:#fff;padding:4.5mm 6mm;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.to[data-mau=dai-mau] .t-dai .t-so{color:#fff}
+.to[data-mau=dai-mau] .t-dai>div{min-width:0}
+.to[data-mau=dai-mau] .t-dai .phai{text-align:right;flex:none;max-width:60mm}
+.to[data-mau=dai-mau] .t-logo{background:#fff;padding:1.5mm;flex:none}
+.to[data-mau=dai-mau] .t-dai .trai{display:flex;gap:5mm;align-items:center}
+.to[data-mau=dai-mau] .t-hai{display:grid;grid-template-columns:1fr 1fr;gap:8mm;margin:4mm 0 1mm}
+.to[data-mau=dai-mau] .t-hai>div{min-width:0}
+.to[data-mau=dai-mau] .t-hai h3{font:600 9.5pt/1.4 Plex,system-ui,sans-serif;color:var(--sac);margin-bottom:1mm}
+.to[data-mau=dai-mau] thead th{background:var(--sac);color:#fff;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.to[data-mau=dai-mau] tbody tr:nth-child(even) td{background:#f0f1f5;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.to[data-mau=dai-mau] tbody tr:last-child td{border-bottom:1.5pt solid var(--sac)}
+.to[data-mau=dai-mau] .t-tong .lon{background:var(--sac);color:#fff;padding:2mm 1.8mm;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+
+/* 3. Ít mực: chữ nhỏ, kẻ mảnh, tổng tiền đưa lên đầu, tiết kiệm giấy */
+.to[data-mau=it-muc]{font-size:9.5pt;line-height:1.35}
+.to[data-mau=it-muc] .t-dinh{display:flex;justify-content:space-between;align-items:flex-end;gap:8mm;padding-bottom:3mm;border-bottom:1.5pt solid var(--sac)}
+.to[data-mau=it-muc] .t-dinh>div{min-width:0}
+.to[data-mau=it-muc] .t-dinh .phai{text-align:right}
+.to[data-mau=it-muc] .t-td{font-size:23pt;font-weight:600;color:var(--sac)}
+.to[data-mau=it-muc] .t-to{font:700 17pt/1.2 Bitter,Georgia,serif}
+.to[data-mau=it-muc] .t-hai{display:grid;grid-template-columns:1fr 1fr;gap:8mm;margin-top:4mm}
+.to[data-mau=it-muc] .t-hai>div{min-width:0}
+.to[data-mau=it-muc] .t-logo{margin-bottom:2mm;max-height:15mm}
+.to[data-mau=it-muc] .t-ten{font-size:11pt}
+.to[data-mau=it-muc] th,.to[data-mau=it-muc] td{padding:.9mm 1.4mm;border-bottom:.5pt solid #b9bdc9}
+.to[data-mau=it-muc] th{font-size:8.5pt;color:#4a4f60;font-weight:400;border-bottom:1pt solid var(--sac)}
+.to[data-mau=it-muc] th:first-child,.to[data-mau=it-muc] td:first-child{padding-left:0;text-align:left}
+.to[data-mau=it-muc] .t-tong p{padding:.5mm 1.4mm}
+.to[data-mau=it-muc] .t-tong .lon{font-size:11pt;color:var(--sac)}
+
+@page{size:A4 portrait;margin:15mm 14mm;@bottom-right{content:"Trang " counter(page) "/" counter(pages);font:8.5pt Plex,system-ui,sans-serif;color:#555}}
+@media print{
+  html,body{background:#fff!important;margin:0;padding:0}
+  .khong-in,noscript{display:none!important}
+  main,.congcu,.haicot,.xem,.dangxem .xem,.ban,.tap{display:block!important;position:static!important;width:auto!important;max-width:none!important;max-height:none!important;margin:0!important;padding:0!important;overflow:visible!important}
+  .tap::before,.tap::after,.to::before{display:none!important}
+  .to{zoom:1!important;width:auto;min-height:0;padding:0;border:0}
+}
